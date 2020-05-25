@@ -1,3 +1,7 @@
 Welcome to the ACPL wiki!
 
 [FAQ](https://github.com/megat69/ACPL/wiki/FAQ)
+
+[Documentation](https://github.com/megat69/ACPL/wiki/Documentation)
+
+[Changelog](https://github.com/megat69/ACPL/wiki/Changelog)
