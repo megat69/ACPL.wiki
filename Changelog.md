@@ -1,4 +1,6 @@
-# Changelog
+## Changelog for 0.8
+- Added the support for randomness in variable creation
+- Added the support for round in int creation
 
 ## Changelog for 0.7
 - Added the support for mathematical equations in variable creation
