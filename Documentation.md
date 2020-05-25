@@ -1,4 +1,4 @@
-# DOCUMENTATION
+### DOCUMENTATION ###
 Actually, this program can only print, input, and create variables.
 
 Things to know :
@@ -54,10 +54,19 @@ It depends :
    It asks the user to type something in the console.
    Syntax : `input(<text>)`
    <text> is the text that will be asked to the user.
- - You can also do mathematical equations to affect variables
+ - You can also do mathematical equations to affect variables. Those equations **CAN NOT** contain any space.
    They can also contain ***ONE*** variable.
    Syntax : `math <equation>`
    As always, a variable is gotten by the syntax `{<type> <name>}`
+ - You can also define them as random.
+   Therefore, type `random(<first_number>, [second_number])`.
+   If both numbers are given, the result will be a random number between them.
+   Else, it will be a random number between 0 and <first_number>.
+   *Variables are not usable inside at the moment.*
+**MODIFIERS :**
+ - Actually, only one exists : `--round`.
+   It is only available for int types and it rounds the result.
+   Syntax : `int <var_name> = <value> --round`
 
 **EXAMPLE 1 :**
 We want to create a variable "pseudo" containing "TheAssassin".
@@ -90,6 +99,11 @@ int new_age = 2*{int age}
 print(Your new age is now {int age} xD !)`
 *Output (for this example, age equals 18) :*
 `Your new age is now 90 xD !`
+
+**EXAMPLE 6 :**
+You want a random number between 1 and 50 for the Lotto.
+*Input :*
+`int Lotto = random(1, 50)`
 
 #### pause ####
 You can pause for a certain amount of time using `pause` method.
