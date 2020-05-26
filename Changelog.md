@@ -1,3 +1,10 @@
+## Changelog for 1.0
+### **1.0 is here !**
+- Added a console
+- You can now run files named differently than "code.acpl" through the console
+- Added a "startup.ini" files containing requirements for both console and compiler
+- Added console commands (Watch more in the documentation)
+
 ## Changelog for 0.8
 - Added the support for randomness in variable creation
 - Added the support for round in int creation
