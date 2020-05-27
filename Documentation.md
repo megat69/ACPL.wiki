@@ -8,6 +8,8 @@ The code has to be in the same folder than the `main.py` file, and inside a file
 This can be modified through the `startup.ini` file or the console.
 This language also does not use quotes (`"`).
 
+Plugin for [Sublime Text 3](https://www.sublimetext.com/3) (Syntax highlighting) disponible in the [wiki](https://github.com/megat69/ACPL/wiki/Sublime-Text---Color-Highlighting).
+
 Before everything, open the console (file `console.py`). Type `help` inside if required.
 Help for the console is not provided in the documentation.
 
@@ -17,6 +19,7 @@ There is no way to do multiline comments at the moment.
 
 #### print ####
 You can use the print method to send something in the console.
+
 **EXAMPLE 1 :**
 *Input :*
 `print(Hello)`
@@ -25,6 +28,7 @@ You can use the print method to send something in the console.
 
 You can also inject ***ONE*** variable inside it by typing `{<var_type> <var_name>}`.
 In practise, if we have a string variable named "pseudo" containing the value "TheAssassin", we can get this :
+
 **EXAMPLE 2 :**
 *Input :*
 `print(Hello, {str pseudo} !)`
