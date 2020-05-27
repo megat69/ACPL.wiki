@@ -7,3 +7,5 @@ Welcome to the ACPL wiki!
 [Documentation](https://github.com/megat69/ACPL/wiki/Documentation)
 
 [Changelog](https://github.com/megat69/ACPL/wiki/Changelog)
+
+[Sublime Text - Color Highlighting](https://github.com/megat69/ACPL/wiki/Sublime-Text---Color-Highlighting)
