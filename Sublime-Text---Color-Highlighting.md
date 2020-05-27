@@ -8,7 +8,7 @@ To do so, just drag and drop the "acpl.sublime-syntax" file (on Windows) in the 
 
 **Tutorial right here :**
 
-![Tutorial GIF.](http://matrobot.free.fr/storage/GIF_Final.gif)
+[Tutorial GIF.](http://matrobot.free.fr/storage/GIF_Final.gif)
 
 If you are not using Sublime Text, plugins for Atom and VS Code are coming soon.
 
