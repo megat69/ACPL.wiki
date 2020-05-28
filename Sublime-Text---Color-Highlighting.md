@@ -10,6 +10,8 @@ To do so, just drag and drop the "acpl.sublime-syntax" file (on Windows) in the 
 
 [Tutorial GIF.](http://matrobot.free.fr/storage/GIF_Final.gif)
 
+If you want to edit `startup.acpl-ini`, you can highlight it by using the [`acpl-ini` file](https://github.com/megat69/ACPL/blob/master/acpl-ini.sublime-syntax) and by dropping it in the same folder.
+
 If you are not using Sublime Text, plugins for Atom and VS Code are coming soon.
 
 If you are not using Windows, sorry, but I cannot help you...
