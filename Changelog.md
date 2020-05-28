@@ -1,3 +1,9 @@
+## Changelog for 1.2
+- Added syntax highlighting for sublime text (`.acpl` and `.acpl-ini` files)
+- Added multiple variable support in print
+- Added a `reload` command for the console
+- Upgraded `startup.acpl-ini`
+
 ## Changelog for 1.0
 ### **1.0 is here !**
 - Added a console
