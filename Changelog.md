@@ -1,3 +1,7 @@
+## Changelog for 1.3
+- Added custom error messages ;)
+- Added multilingual support (french and english). *Console and errors only are supported at the moment.*
+
 ## Changelog for 1.2
 - Added syntax highlighting for sublime text (`.acpl` and `.acpl-ini` files)
 - Added multiple variable support in print
