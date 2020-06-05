@@ -1,3 +1,6 @@
+## Changelog for 1.4.2
+- Added option `use-colors` in the ini file, defining if it will use the colors or not in the console.
+
 ## Changelog for 1.4.1
 - Language translated everywhere !
 
