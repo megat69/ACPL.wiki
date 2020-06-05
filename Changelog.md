@@ -1,3 +1,6 @@
+## Changelog for 1.4.1
+- Language translated everywhere !
+
 ## Changelog for 1.4
 - Now updates automatically !
 - Supports dutch *Console and errors only*
