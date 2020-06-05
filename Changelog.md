@@ -1,3 +1,6 @@
+## Changelog for 1.4.3
+- Fixed a lot of bugs and shells.
+
 ## Changelog for 1.4.2
 - Added option `use-colors` in the ini file, defining if it will use the colors or not in the console.
 
