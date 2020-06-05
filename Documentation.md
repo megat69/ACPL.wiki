@@ -1,3 +1,6 @@
+### REQUIRED LIBRARIES ###
+`psutil` and `requests` libraries needs to be installed separately.
+
 ### DOCUMENTATION ###
 Actually, this program can only print, input, create variables, and pause.
 
