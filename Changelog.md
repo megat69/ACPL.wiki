@@ -1,3 +1,6 @@
+## Changelog for 2.1
+- Variables are usable everywhere again
+
 ## Changelog for 2.0
 ** TO APPLY MANUALLY **
 
