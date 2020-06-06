@@ -1,0 +1,126 @@
+### REQUIRED LIBRARIES ###
+`psutil` and `requests` libraries needs to be installed separately.
+
+### DOCUMENTATION ###
+Actually, this program can only print, input, create variables, and pause.
+
+Things to know :
+This program works line per line, which means that it is **ONE INSTRUCTION PER LINE**.
+You can also use a comma (`;`) to mark the end of the line, but it is not required.
+This can be modified through the `startup.ini` file or the console.
+This language also does not use quotes (`"`).
+
+Plugin for [Sublime Text 3](https://www.sublimetext.com/3) (Syntax highlighting) disponible in the [wiki](https://github.com/megat69/ACPL/wiki/Sublime-Text---Color-Highlighting).
+Plugin for ini file also disponible in the [wiki](https://github.com/megat69/ACPL/wiki/Sublime-Text---Color-Highlighting).
+
+Before everything, open the console (file `console.py`). Type `help` inside if required.
+Help for the console is not provided in the documentation.
+
+#### comments #####
+You can comment line per line with `#` or `//`.
+There is no way to do multiline comments at the moment.
+
+#### print ####
+You can use the print method to send something in the console.
+
+**EXAMPLE 1 :**
+*Input :*
+`print(Hello)`
+*Output :*
+`Hello`
+
+You can also inject variables inside it by typing `{<var_name>}`.
+
+In practise, if we have a string variable named "pseudo" containing the value "TheAssassin", we can get this :
+
+**EXAMPLE 2 :**
+*Input :*
+`print(Hello, {pseudo} !)`
+*Output :*
+`Hello, TheAssassin !`
+
+It works with every type of variable.
+
+#### variables ####
+Variables have to be defined clearly.
+It follows the form `var <var_name> = <value>`.
+
+**Change for 2.0 :** No longer variable types
+
+<var_name>
+The variable name. Note that two variables with different types can have the same name, even if not recommended.
+
+<value>
+It depends :
+
+ - If integer, it is simply a whole number.
+ - If float, as written earlier, the whole part and the decimal part are seprated by a comma (`,`) or a dot (`.`).
+ - If string, it is as many characters, symbols, and digits as you want.
+ - If boolean, it is `true` or `false`. Every type of lower and upper case is accepted.
+
+**SPECIAL VALUES :**
+ - It can also be special values :  you can meet the `input` method.
+   It asks the user to type something in the console.
+   Syntax : `input(<text>)`
+   <text> is the text that will be asked to the user.
+   You can also put `\n` to create a newline.
+
+ - You can also do mathematical equations to affect variables. Those equations **CAN NOT** contain any space.
+   They can also contain variables.
+   Syntax : `<equation>`
+   At the moment, it is no longer variables in them.
+ - You can also define them as random.
+   **Random deleted at the moment !**
+   Therefore, type `random(<first_number>, [second_number])`.
+   If both numbers are given, the result will be a random number between them.
+   Else, it will be a random number between 0 and <first_number>.
+   *Variables are not usable inside at the moment.*
+
+**MODIFIERS :**
+ - Actually, only one exists : `--round`.
+   It basically rounds the result.
+   Syntax : `<var_name> = <value> --round`
+
+**EXAMPLE 1 :**
+We want to create a variable "pseudo" containing "TheAssassin".
+*Input :*
+`var pseudo = TheAssassin`
+*To use it :*
+`{pseudo}`
+
+**EXAMPLE 2 :**
+We want to ask the user for his pseudo :
+*Input :*
+`var pseudo = input(What is your pseudo ? )`
+
+**EXAMPLE 3 :**
+We want to calculate `3*(6^2)` and store it into a variable "operation".
+*Input :*
+`var operation = 3*(6^2)`
+
+**EXAMPLE 4 :** *Broken at the moment*
+We have a variable "age" containing the value `18`. We want to multiply it by 2 *(don't ask why xD)*
+And then store it into "double"
+*Input :*
+`var double = 2*{int age}`
+
+**EXAMPLE 5 :** *Also broken*
+We ask the user for his age and we multiply it by 5.
+*Input :*
+`int age = input(What is your age ? )
+int new_age = 2*{int age}
+print(Your new age is now {int age} xD !)`
+*Output (for this example, age equals 18) :*
+`Your new age is now 90 xD !`
+
+**EXAMPLE 6 :** *Broken again*
+You want a random number between 1 and 50 for the Lotto.
+*Input :*
+`int Lotto = random(1, 50)`
+
+#### pause ####
+You can pause for a certain amount of time using `pause` method.
+Syntax : pause(<seconds>)
+<seconds>
+Can be an integer value, a float value, or a variable.
+If you use a variable, the syntax is `pause({<variable_name>}).
