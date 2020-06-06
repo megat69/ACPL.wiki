@@ -1,3 +1,10 @@
+## Changelog for 2.2
+*Apply manually !*
+
+- Added libs
+- Added `lib` command to console
+- Added a few features
+
 ## Changelog for 2.1
 - Variables are usable everywhere again
 
