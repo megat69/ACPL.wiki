@@ -1,3 +1,12 @@
+## Changelog for 2.0
+** TO APPLY MANUALLY **
+
+*Older versions not compatible with this one !*
+- No longer typed vars, they are now flexible, with new syntax !
+- Rewrote the entire code, now simpler, faster, better, a with more functionalities !
+- Now translated in Azeri and Turkish !
+- Updated the update checker, works better now.
+
 ## Changelog for 1.4.4
 **EMERGENCY UPDATE - To apply manually**
 - Big changes made to the updater.
