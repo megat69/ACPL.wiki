@@ -1,3 +1,8 @@
+## Changelog for 2.3
+- `if` and `else` are finally here !
+  Go to the wiki for further information
+- Italian translation !
+
 ## Changelog for 2.2
 *Apply manually !*
 
@@ -14,7 +19,7 @@
 *Older versions not compatible with this one !*
 - No longer typed vars, they are now flexible, with new syntax !
 - Rewrote the entire code, now simpler, faster, better, a with more functionalities !
-- Now translated in Azeri and Turkish !
+- Now translated in Azerbaijani and Turkish !
 - Updated the update checker, works better now.
 
 ## Changelog for 1.4.4
