@@ -11,6 +11,7 @@ If you use a new function given by this lib, type `lib <this function>`.
 
 - String : basic string manipulations
 - Wait_until_user_input : gives a new funtion to wait until user input.
+- Run_file : gives a new function to run another code file.
 
 
 ## String
@@ -25,3 +26,11 @@ This function, as its name suggests, pauses the program until the user types "En
 
 **Syntax : **
 `lib wait_until_user_input`
+
+## Run_file
+This lib gives a new function : `run_file`.
+
+This function, as its name suggests, allows you to run a specific acpl file.
+
+**Syntax : **
+`lib run_file <file>`
