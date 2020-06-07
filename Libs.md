@@ -5,13 +5,23 @@ You can download and install libs through the console commands.
 Type `lib install <lib>` to install one and `lib update <lib>` to update one.
 
 To use one, declare at the beginning of your program `$use: <lib>`.
+If you use a new function given by this lib, type `lib <this function>`.
 
 **Actual disponble libs :**
 
 - String : basic string manipulations
+- Wait_until_user_input : gives a new funtion to wait until user input.
 
 
 ## String
 This lib adds two modifiers to the variables : 
 - `--lower` sets the variable in lower case
 - `--upper` sets the variable in upper case
+
+## Wait_until_user_input
+This lib gives a brand new function : `wait_until_user_input`.
+
+This function, as its name suggests, pauses the program until the user types "Enter".
+
+**Syntax : **
+`lib wait_until_user_input`
