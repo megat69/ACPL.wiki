@@ -3,8 +3,6 @@
 You can also run `setup.py`.
 
 ### DOCUMENTATION ###
-Actually, this program can only print, input, create variables, and pause.
-
 Things to know :
 This program works line per line, which means that it is **ONE INSTRUCTION PER LINE**.
 You can also use a comma (`;`) to mark the end of the line, but it is not required.
@@ -192,3 +190,4 @@ To use one, declare at the beginning of your program `$use: <lib>`.
 - Run_file : allows you to run another ACPL code file.
 - Os : allow you to run a system command.
 - Colors : Allows you to put colors in your prints or variables ONLY IF the `use-colors` in the `startup.acpl-ini` is set to `True`.
+- Files : Basic file manipulations. *Does not work very well*
