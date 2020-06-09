@@ -25,5 +25,15 @@ This Python file follows the following conventions :
     * `functions+variables`, if the lib adds both ;
     * ~~`modifiers`, if the lib adds modifiers.~~ *This one is currently unavailable !*
 
+That's it for the rules, now, you can access some other things by different ways :
+- If you want to access the current code line *(the word `lib` has been removed at the beginning of this line)*, you can type `var_line`. But I recommend you to do `line = var_line` and use the variable `line` created. It works better.
+- If you want to access the user's defined variables or create new ones, just type `VARIABLES_CONTAINER`. As for the last one, I recommend you to do `variables_container = VARIABLES_CONTAINER` and use this variable `variables_container`. Also, do keep in mind that this variable is a dictionary.
+   * If you touched or modified any of the user variables, they won't be modified anywhere. If you want to modify them, use this code at the end of your code : 
+```python
+with open("var_transfer.json", "w") as transfer_file:
+    transfer_file.write(json.dumps(variables_container))
+    transfer_file.close()
+```
+
 
 ## How to publish your lib
