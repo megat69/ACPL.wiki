@@ -57,3 +57,13 @@ error(line_numbers, "LibError", f"Variable required at this position, got \"{lin
 ```
 
 ## How to publish your lib
+
+First, join the ACPL official Discord server [*(link here)*](https://discord.gg/MBuKcUn).
+
+Then, go in the channel **#lib-submitting** and do as following : 
+- Introduce yourself
+- Present your lib
+- Upload the lib file
+And wait for my answer !
+
+In most of the cases, the lib will be accepted and will be downloadable by anyone.
