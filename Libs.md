@@ -75,5 +75,7 @@ Disponible commands :
 - Write : Rewrites the entire file.
 
 **Syntax :**
+
 `lib read <file> <method> <line_number> <return_variable>`
+
 `lib write <file> <content>`
