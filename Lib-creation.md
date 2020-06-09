@@ -27,6 +27,7 @@ This Python file follows the following conventions :
 
 That's it for the rules, now, you can access some other things by different ways :
 - If you want to access the current code line *(the word `lib` has been removed at the beginning of this line)*, you can type `var_line`. But I recommend you to do `line = var_line` and use the variable `line` created. It works better.
+- If you want to access the number of the code line, just type `line_numbers`.
 - If you want to access the user's defined variables or create new ones, just type `VARIABLES_CONTAINER`. As for the last one, I recommend you to do `variables_container = VARIABLES_CONTAINER` and use this variable `variables_container`. Also, do keep in mind that this variable is a dictionary.
    * If you touched or modified any of the user variables, they won't be modified anywhere. If you want to modify them, use this code at the end of your code : 
 ```python
@@ -35,5 +36,24 @@ with open("var_transfer.json", "w") as transfer_file:
     transfer_file.close()
 ```
 
+Just to give my personal advice on how to decompose the code line, that is how I do : 
+```python
+if line.startswith("<first_word>"):
+    line = line.replace("<first_word> ", "", 1)
+    # And you keep going this way with each word.
+```
+
+If you want to detect the variables in the code line, do it this way : 
+```python
+if "{" in line and "}" in line:
+    variable = line[line.find("{") + 1:line.find("}")]
+```
+
+If you want to tell the user about an error, do it using the `error()` function (*Syntax :* `error(<line_numbers>, <error_type>, [message_to_the_user])`. Then, it is better to stop the program. To do it, just import the Python lib `sys` at the beginning of your Python program and type `sys.exit()`.
+
+Little showcase of the error function : 
+```python
+error(line_numbers, "LibError", f"Variable required at this position, got \"{line[0]}\" instead.")
+```
 
 ## How to publish your lib
