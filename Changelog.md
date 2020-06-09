@@ -1,3 +1,7 @@
+## Changelog for 2.4
+- New lib : colors
+- Now able to access the code's variables in the libs ! Just look how it has been done in `libs/lib_colors.py`.
+
 ## Changelog for 2.3
 - `if` and `else` are finally here !
   Go to the wiki for further information
