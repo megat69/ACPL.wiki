@@ -188,3 +188,7 @@ To use one, declare at the beginning of your program `$use: <lib>`.
 **Actual disponble libs :**
 
 - String : basic string manipulations
+- Wait_until_user_input : gives a new funtion to wait until user input.
+- Run_file : allows you to run another ACPL code file.
+- Os : allow you to run a system command.
+- Colors : Allows you to put colors in your prints or variables ONLY IF the `use-colors` in the `startup.acpl-ini` is set to `True`.
