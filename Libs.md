@@ -16,7 +16,7 @@ Everyone can submit his lib on the [Discord](https://discord.gg/MBuKcUn), and I'
 - Run_file : gives a new function to run another code file.
 - Os : Allows you to run a system command.
 - Colors : Allows you to put colors in your prints or variables ONLY IF the `use-colors` in the `startup.acpl-ini` is set to `True`.
-
+- Files : Basic file manipulations. *Does not work very well*
 
 ## String
 This lib adds two modifiers to the variables : 
@@ -66,3 +66,14 @@ Disponible colors and formatting :
 
 **Syntax :**
 `print({bcolors.FAIL}{bcolors.BOLD}Critical error !{bcolors.ENDC})`
+
+## Files
+This lib allows some basic file manipulations. *Remember, it does not work very well !*
+
+Disponible commands : 
+- Read : Reads a specific line of the file and returns it into a variable.
+- Write : Rewrites the entire file.
+
+**Syntax :**
+`lib read <file> <method> <line_number> <return_variable>`
+`lib write <file> <content>`
