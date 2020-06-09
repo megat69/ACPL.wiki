@@ -1,3 +1,6 @@
+## Changelog for 2.5
+- Added a compiler ! You can now transpile your ACPL programs in Python !
+
 ## Changelog for 2.4
 - New lib : colors
 - Now able to access the code's variables in the libs ! Just look how it has been done in `libs/lib_colors.py`.
