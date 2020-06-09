@@ -7,7 +7,7 @@ Type `lib install <lib>` to install one and `lib update <lib>` to update one.
 To use one, declare at the beginning of your program `$use: <lib>`.
 If you use a new function given by this lib, type `lib <this function>`.
 
-Everyone can submit his lib on the [Discord](https://discord.gg/MBuKcUn), and I'll publish it every time (except some obvious exceptions (not enough optimized, dangerous, or NSFW)) !
+Everyone can submit his lib on the [Discord](https://discord.gg/MBuKcUn), and I'll publish it every time (except some obvious exceptions (not enough optimized, dangerous, or NSFW)) ! [Tutorial here.](https://github.com/megat69/ACPL/wiki/Lib-creation)
 
 **Actual disponble libs :**
 
