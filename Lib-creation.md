@@ -18,5 +18,12 @@ This Python file follows the following conventions :
 - It has to be a python file *(extension `.py`)*
 - The name has to be in lower case, without symbols or numbers except the underline character (`_`).
 - The name has to start by `lib_`.
+- The first line of the file has to be its version, with this syntax : `version = "<version>"`
+- The second line of the file has to be the lib type, and can be one of the following : 
+    * `functions`, if the lib contains only functions ;
+    * `variables`, if the lib adds only variables ;
+    * `functions+variables`, if the lib adds both ;
+    * ~~`modifiers`, if the lib adds modifiers.~~ *This one is currently unavailable !*
+
 
 ## How to publish your lib
