@@ -1,3 +1,17 @@
+## Changelog for 3.2
+- Added `for` loop
+
+## Changelog for 3.1
+- Added if and else
+
+### Changelog for 3.0
+*Apply manually*
+- Remade whole code
+- Remade syntax
+- Added a new option in the ini file
+- Removed compiler
+- Improved processing time
+
 ## Changelog for 2.5
 - Added a compiler ! You can now transpile your ACPL programs in Python !
 
@@ -21,7 +35,7 @@
 - Variables are usable everywhere again
 
 ## Changelog for 2.0
-** TO APPLY MANUALLY **
+**TO APPLY MANUALLY**
 
 *Older versions not compatible with this one !*
 - No longer typed vars, they are now flexible, with new syntax !
