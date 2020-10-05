@@ -1,3 +1,14 @@
+### Changelog for 3.3
+- Added the support for equations.
+It works this way :
+
+*Input :*
+`print 10 multiplied by 2 equals <{number}*2>`
+*Output :*
+`10 multiplied by 2 equals 20`
+
+- Added the `deletevar` command.
+
 ### Changelog for 3.2.1
 - Added `ini-content` command to the console.
 This command allows you to see what's inside the ini file from the console.
