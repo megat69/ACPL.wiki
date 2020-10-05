@@ -40,6 +40,15 @@ In practise, if we have a string variable named "pseudo" containing the value "T
 
 It works with every type of variable.
 
+Otherwise, you can use `<equation>` to make an equation.
+
+With a variable `number` equals to ten, that we want to multiply by two :
+
+*Input :*
+`print 10 multiplied by 2 equals <{number}*2>`
+*Output :*
+`10 multiplied by 2 equals 20`
+
 #### variables ####
 Variables have to be defined clearly.
 It follows the form `var <var_name> = <value>`.
@@ -192,6 +201,14 @@ Syntax : pause <seconds>
 <seconds>
 Can be an integer value, a float value, or a variable.
 If you use a variable, the syntax is `pause {<variable_name>}.
+ 
+#### deletevar ####
+You can delete an unnecessary variable and free memory with this instruction.
+
+Simply type `deletevar <variable_name>` to do so.
+
+*Example :*
+`deletevar Test` will delete var `Test`.
  
 #### libraries ####
 For further detail, go to the wiki page.
