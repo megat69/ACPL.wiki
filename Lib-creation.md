@@ -42,6 +42,28 @@ If you don't respect those rules, your lib won't work properly, or maybe won't w
       - `file_name` : The file in which to replace the line.
       - `index` : The number of the line to insert to. **BEWARE ! IT STARTS BY 0 !**
       - `value` : The text to put in that line.
+    - And a few others, you can look them up by yourself. *No I'm absolutely not tired of writing a documentation of my functions*
+- Your code has to contain three functions with reserved names and parameters. Their `return`s have also to be fixed.
+  - Function #1 : `requirements(file)`
+    - This function gives the program the name of the variables you want to access, other than `line` (which is the line of code) and `variables_container` (which is where all the program's variables are stored).
+    - The argument `file` tells you if the program is curently looking for the ACPL function or it's compiler equivalent. With that, you can decide which variables to choose depending on if it is equal to `main` (ACPL code) or `compiler`.
+    - All the variables you can access are defined at line 73 and following in `main.py`.
+    - You have to return a tuple containing all the variables you need to access. If you don't need any of them, return an empty tuple.
+  - Function #2 : `main(line, variables_container, other_args)`
+    - This function is basically the main function of your lib, the one that will analyse the current line of code, and act as consequence.
+    - You have to return a tuple containing `line`, `variables_container`, and all the other variables you modified. For these other variables you modified, you need to return a list (or tuple) inside the tuple, as element n°2, containing the name of the variable to modify *(as string)* and its value.
+      - Example of a correct return, if you modified the `line_number` and the `code_lines` : 
+      - `return line, variables_container, ["line_number", line_number, "code_lines", code_lines]`
+    - This return has to be at the end of the function, and returned IN EVERY SINGLE CASE, EVEN IF NOTHING HAS BEEN MODIFIED.
+    - All the variables you asked for in `requirements()` will be given as tuple in `other_args`, in the order you asked them.
+    - For example, you asked for `line_numbers` and `code_lines`, `other_args[0]` will be equal to the value of `line_numbers`, and `args[1]` to the value of `code_lines`.
+    - To begin parsing the line, I recommend using an `if` statement this way : 
+```python
+if line.startswith("<e.g. lib_name>"):
+    line = line.replace("<e.g. lib_name> ", "", 1)
+    # Your code
+```
+
 
 ## How to publish your lib
 
