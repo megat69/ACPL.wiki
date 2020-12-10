@@ -8,53 +8,25 @@
 ## Things to know
 First thing to know, your lib has to be coded in Python.
 
-If you use any external Python library, tell me, and I'll add them to the `setup.py`.
-
-Then, keep in mind that every lib is run from the same folder as `main.py`.
+If you use any external Python library, tell me, make sure that the library will be installed by the user once he downloads the lib.
 
 ## How to create your lib
 First, you need to create a Python file.
 This Python file follows the following conventions :
 - It has to be a python file *(extension `.py`)*
 - The name has to be in lower case, without symbols or numbers except the underline character (`_`).
-- The name has to start by `lib_`.
-- The first line of the file has to be its version, with this syntax : `version = "<version>"`
-- The second line of the file has to be the lib type, and can be one of the following : 
-    * `functions`, if the lib contains only functions ;
-    * `variables`, if the lib adds only variables ;
-    * `functions+variables`, if the lib adds both ;
-    * ~~`modifiers`, if the lib adds modifiers.~~ *This one is currently unavailable !*
 
-That's it for the rules, now, you can access some other things by different ways :
-- If you want to access the current code line *(the word `lib` has been removed at the beginning of this line)*, you can type `var_line`. But I recommend you to do `line = var_line` and use the variable `line` created. It works better.
-- If you want to access the number of the code line, just type `line_numbers`.
-- If you want to access the user's defined variables or create new ones, just type `VARIABLES_CONTAINER`. As for the last one, I recommend you to do `variables_container = VARIABLES_CONTAINER` and use this variable `variables_container`. Also, do keep in mind that this variable is a dictionary.
-   * If you touched or modified any of the user variables, they won't be modified anywhere. If you want to modify them, use this code at the end of your code : 
-```python
-with open("var_transfer.json", "w") as transfer_file:
-    transfer_file.write(json.dumps(variables_container))
-    transfer_file.close()
-```
-
-Just to give my personal advice on how to decompose the code line, that is how I do : 
-```python
-if line.startswith("<first_word>"):
-    line = line.replace("<first_word> ", "", 1)
-    # And you keep going this way with each word.
-```
-
-If you want to detect the variables in the code line, do it this way : 
-```python
-if "{" in line and "}" in line:
-    variable = line[line.find("{") + 1:line.find("}")]
-```
-
-If you want to tell the user about an error, do it using the `error()` function (*Syntax :* `error(<line_numbers>, <error_type>, [message_to_the_user])`. Then, it is better to stop the program. To do it, just import the Python lib `sys` at the beginning of your Python program and type `sys.exit()`.
-
-Little showcase of the error function : 
-```python
-error(line_numbers, "LibError", f"Variable required at this position, got \"{line[0]}\" instead.")
-```
+Your lib has a few elements to respect, in order for it to work.
+If you don't respect those rules, your lib won't work properly, or maybe won't work at all !
+- You have to import everything from `recurrent_classes`, by doing `from recurrent_classes import *`.
+  - You need it for the ibs to work.
+  - It gives you access to a lot of functions : 
+    - `error(line_number:int, error_type:str, message=None, *args)`
+      - This function allows you to throw an error when something goes wrong, and this error will stop the program automatically.
+      - `line_number` can be accessed with the variable `line_numbers` if you request it *(see later)*
+      - `error_type` can be whatever you want, but I recommend a CamelCase name, easily recognizable.
+      - `message` and `*args` are the message you want to send to the user, with a clear explanation of the error. You can also not add this message, and in that case, it will simply say that *A `error_type` has been raised on line `line_number`*.
+    - 
 
 ## How to publish your lib
 
