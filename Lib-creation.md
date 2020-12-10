@@ -15,6 +15,7 @@ First, you need to create a Python file.
 This Python file follows the following conventions :
 - It has to be a python file *(extension `.py`)*
 - The name has to be in lower case, without symbols or numbers except the underline character (`_`).
+- If your lib has to use files, it has to create a folder with the name of lib, and the files have to be inside of that folder. If not, your lib will be rejected.
 
 Your lib has a few elements to respect, in order for it to work.
 If you don't respect those rules, your lib won't work properly, or maybe won't work at all !
@@ -26,7 +27,21 @@ If you don't respect those rules, your lib won't work properly, or maybe won't w
       - `line_number` can be accessed with the variable `line_numbers` if you request it *(see later)*
       - `error_type` can be whatever you want, but I recommend a CamelCase name, easily recognizable.
       - `message` and `*args` are the message you want to send to the user, with a clear explanation of the error. You can also not add this message, and in that case, it will simply say that *A `error_type` has been raised on line `line_number`*.
-    - 
+    - `replace_line(file_name:str, line_num:int, text:str)`
+      - If your library uses files, you can use this function to replace one line of your file with another.
+      - `file_name` : The file in which to replace the line.
+      - `line_num` : The number of the line to replace. **BEWARE ! IT STARTS BY 0 !**
+      - `text` : The text to put in that line. **BEWARE ! If you only want to modify that line, don't forget the `\n` at the end !**
+    - `delete_line(file_name:str, line_number:int, condition:bool=True)`
+      - If you want to delete a line of a file, this function is for you.
+      - `file_name` : The file in which to delete the line.
+      - `line_number` : The number of the line to delete. **BEWARE ! IT STARTS BY 0 !**
+      - `condition` : If you want to put a condition in place of that statement, you can ! The line will only be deleted if this condition is True.
+    - `insert_line(path_to_file:str, index:int, value:str)`
+      - If you want to insert a line in a file, you can use this function.
+      - `file_name` : The file in which to replace the line.
+      - `index` : The number of the line to insert to. **BEWARE ! IT STARTS BY 0 !**
+      - `value` : The text to put in that line.
 
 ## How to publish your lib
 
