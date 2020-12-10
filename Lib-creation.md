@@ -63,7 +63,12 @@ if line.startswith("<e.g. lib_name>"):
     line = line.replace("<e.g. lib_name> ", "", 1)
     # Your code
 ```
+  - Function #3 : `pytranslation(line, other_args)`
+    - In that function, you'll have to return like in the main one, parse like in the main one, but at the end, `line` has to be what will be inserted in the Python file.
+    - For example, if I want to do the square root of a variable, line will be equal at the end to `<variable> = sqrt(<value>)`
+    - As earlier, you have to return everything, at anytime, and to parse with the same `if` statement as earlier.
 
+You can do as you want for the rest of the file.
 
 ## How to publish your lib
 
@@ -75,4 +80,4 @@ Then, go in the channel **#lib-submitting** and do as following :
 - Upload the lib file
 And wait for my answer !
 
-In most of the cases, the lib will be accepted and will be downloadable by anyone.
+In most of the cases, the lib will be accepted and will be downloadable by everyone.
