@@ -6,7 +6,9 @@ Welcome to the ACPL wiki!
 
 [Documentation](https://github.com/megat69/ACPL/wiki/Documentation)
 
-[Libs documentation + list](https://github.com/megat69/ACPL/wiki/Libs)
+[Libs documentation](https://github.com/megat69/ACPL/wiki/Libs)
+
+[Libs creation](https://github.com/megat69/ACPL/wiki/Lib-creation)
 
 [Changelog](https://github.com/megat69/ACPL/wiki/Changelog)
 
