@@ -43,7 +43,7 @@ If you don't respect those rules, your lib won't work properly, or maybe won't w
       - `index` : The number of the line to insert to. **BEWARE ! IT STARTS BY 0 !**
       - `value` : The text to put in that line.
     - And a few others, you can look them up by yourself. *No I'm absolutely not tired of writing a documentation of my functions*
-- Your code has to contain three functions with reserved names and parameters. Their `return`s have also to be fixed.
+- Your code has to contain four functions with reserved names and parameters. Their `return`s have also to be fixed.
   - Function #1 : `requirements(file)`
     - This function gives the program the name of the variables you want to access, other than `line` (which is the line of code) and `variables_container` (which is where all the program's variables are stored).
     - The argument `file` tells you if the program is curently looking for the ACPL function or it's compiler equivalent. With that, you can decide which variables to choose depending on if it is equal to `main` (ACPL code) or `compiler`.
@@ -67,6 +67,14 @@ if line.startswith("<e.g. lib_name>"):
     - In that function, you'll have to return like in the main one, parse like in the main one, but at the end, `line` has to be what will be inserted in the Python file.
     - For example, if I want to do the square root of a variable, line will be equal at the end to `<variable> = sqrt(<value>)`
     - As earlier, you have to return everything, at anytime, and to parse with the same `if` statement as earlier.
+  - Function #4 : `libs_to_import()`
+    - This function returns all the required libs by the final python file this way :
+    - If the generated result does not require anything in order to work, just return a tuple containing to empty tuples, this way : `return (tuple(), tuple())`
+    - If it only requires to import a full lib, (*example : `sys`*), the first tuple contains that lib : `return (("sys",), tuple())`
+    - If you need more of those : `return (("sys", "math", "tkinter"), tuple())`
+    - The other tuple contains all the functions from libs. If you want `from json import load`, then : `return (tuple(), (("json", "load"),))`
+    - If you want `from json import load, dump`, then : `return (tuple(), (("json", "load, dump"),))`
+    - And if you want `from json import load` and `from math import *` : `return (tuple(), (("json", "load"), ("math", "*")))`
 
 You can do as you want for the rest of the file.
 
