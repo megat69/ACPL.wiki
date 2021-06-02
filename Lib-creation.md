@@ -20,7 +20,7 @@ This Python file follows the following conventions :
 Your lib has a few elements to respect, in order for it to work.
 If you don't respect those rules, your lib won't work properly, or maybe won't work at all !
 - You have to import everything from `recurrent_classes`, by doing `from recurrent_classes import *`.
-  - You need it for the ibs to work.
+  - You need it for the libs to work.
   - It gives you access to a lot of functions : 
     - `error(line_number:int, error_type:str, message=None, *args)`
       - This function allows you to throw an error when something goes wrong, and this error will stop the program automatically.
